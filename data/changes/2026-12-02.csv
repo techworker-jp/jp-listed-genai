@@ -1,0 +1,11 @@
+﻿版,事例ID,区分,変わった列,統合先の事例ID
+2026-12-02,4004-0001,変更,approach;checked_at;limitations;outcome;policy_types;products;providers;source_count;sources_detail,
+2026-12-02,4419-0003,追加,,
+2026-12-02,4536-0003,変更,checked_at;limitations;outcome;source_count;sources_detail,
+2026-12-02,5831-0008,追加,,
+2026-12-02,6098-0006,追加,,
+2026-12-02,6503-0006,追加,,
+2026-12-02,8053-0004,追加,,
+2026-12-02,8411-0014,追加,,
+2026-12-02,9022-0006,追加,,
+2026-12-02,9715-0003,追加,,
