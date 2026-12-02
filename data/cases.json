@@ -3287,6 +3287,69 @@
     "lastChangedVersion": "2026-10-21"
   },
   {
+    "id": "1803-0005",
+    "code": "1803",
+    "name": "清水建設",
+    "industry33": "建設業",
+    "market": "プライム",
+    "kind": "活用事例",
+    "title": "AI推進の3組織の14人が2か月で Microsoft Copilot Studio のAIエージェントを5つ自作し、現場の申請業務で月200分を10分にする試算",
+    "summary": "清水建設でAI活用を進める3組織の14人が、2026年6月末から約2か月、Beyontの伴走支援を受けて5チームに分かれ、Microsoft Copilot Studio でAIエージェントを自分で作った。題材は各自の担当業務から選び、業務の管理、問い合わせへの回答、研究のデータの利用、現場の申請、社内の文書を承認する流れの5つにした。",
+    "problem": "定型業務を自動にするAIエージェントを目指したが、道具の使い方や向く業務がはっきりせず、推進する側の知識も足りなかった。",
+    "approach": "外部に作って納めてもらう案から、推進役が自ら作って向く業務と社内の整備事項を見極める形に変えた。インフラの部署が用意した研修用の環境で、講座、チームごとの構築、相談会、合同の発表会まで行った。申請業務では今のやり方を変えず、集まったデータをAIで整える形にした。",
+    "outcome": "協力会社・施工管理者・施主の間の申請業務では、月に約10回ある事前管理の作業が1回約20分から約1分になり、月200分が10分になると試算した。デモ版を試した部署から実用化を望む声が出た。",
+    "limitations": "数字は試算。研修環境で作ったもので、現場で実際に使うための全社共通の道具としての採用や基盤づくりは、会社の方針を検討している段階。Copilot Studio は手入力が多く事前の学習なしでは使いにくく、現場に広げるには社内に作り手を置く体制が要るとしている。出典は提供会社の事例と報道で、清水建設の当事者の発表は見つからない。",
+    "areaMain": "店舗・現場運営",
+    "areas": [
+      "店舗・現場運営",
+      "総務・社内の問い合わせ・ナレッジ",
+      "研究開発"
+    ],
+    "useMain": "業務の自動化・AIエージェント",
+    "uses": [
+      "業務の自動化・AIエージェント"
+    ],
+    "audience": "社内の業務",
+    "scope": "複数部署",
+    "stage": "実証・試行",
+    "policyTypes": [],
+    "providers": [
+      "Microsoft"
+    ],
+    "products": [
+      "Microsoft Copilot Studio",
+      "Copilot Studio"
+    ],
+    "publishedAt": "2026-11-17",
+    "startedAt": "2026-06",
+    "sources": [
+      {
+        "url": "https://www.skillupai.com/success_stories/shimizu2/",
+        "title": "AI推進3組織が2ヶ月でAIエージェントを自ら構築──「何ができて、何に向いているのか」を見極め、全社活用への道筋を描く",
+        "publisher": "Beyont（スキルアップAI）",
+        "publishedAt": "2026-11-17",
+        "kind": "提供企業の導入事例"
+      },
+      {
+        "url": "https://beyont.jp/news/20261125-110000/",
+        "title": "清水建設のAI推進3組織に「AIエージェント構築伴走支援」を実施 ～2ヶ月の伴走で「できること・向いている業務」を見極め、全社活用の道筋を描く～",
+        "publisher": "Beyont",
+        "publishedAt": "2026-11-25",
+        "kind": "提供企業の導入事例"
+      },
+      {
+        "url": "https://kn.itmedia.co.jp/kn/article/2612/02/2000003595/",
+        "title": "清水建設は「月200分の作業を10分に短縮」するAIエージェントをどう内製開発した？",
+        "publisher": "キーマンズネット（ITmedia）",
+        "publishedAt": "2026-12-02",
+        "kind": "報道"
+      }
+    ],
+    "checkedAt": "2026-12-03",
+    "firstVersion": "2026-12-03",
+    "lastChangedVersion": "2026-12-03"
+  },
+  {
     "id": "1808-0001",
     "code": "1808",
     "name": "長谷工コーポレーション",
@@ -24074,6 +24137,55 @@
     "lastChangedVersion": "2026-10-21"
   },
   {
+    "id": "3092-0006",
+    "code": "3092",
+    "name": "ＺＯＺＯ",
+    "industry33": "小売業",
+    "market": "プライム",
+    "kind": "活用事例",
+    "title": "ZOZOTOWNの商品ページで、素材やサイズの疑問、レビューのまとめ、似た商品探しを生成AIに会話で相談できる機能を始める",
+    "summary": "ZOZOが2026年12月2日、ブラウザ版のZOZOTOWNで、買う前の迷いを生成AIに会話で聞ける機能を始めた。商品の素材・サイズ・手入れの質問に答えるほか、購入者のレビューをまとめ、似た商品や合わせる商品を探し、複数の商品を表で比べる。会話で伝えた体型や好みはその後の答えに生かし、会話は商品ごとに残る。",
+    "problem": "服を買うときは、素材の質感やサイズ、合わせ方などで迷う場面がある。",
+    "approach": "商品ページの「アイテムについて相談をはじめる」から、ログインした利用者が質問を入力する。PCとスマートフォンのブラウザ版から始めた。",
+    "outcome": "",
+    "limitations": "アプリ版への対応、購買履歴や計測データの活用、対応範囲の拡大はこれからの予定。",
+    "areaMain": "顧客対応・問い合わせ",
+    "areas": [
+      "顧客対応・問い合わせ",
+      "営業・マーケティング"
+    ],
+    "useMain": "対話での応対",
+    "uses": [
+      "対話での応対",
+      "要約・議事録",
+      "検索・質問への回答"
+    ],
+    "audience": "顧客向けの製品・サービス",
+    "scope": "不明",
+    "stage": "本番運用",
+    "policyTypes": [],
+    "providers": [
+      "非公表"
+    ],
+    "products": [
+      "ZOZOTOWN"
+    ],
+    "publishedAt": "2026-12-02",
+    "startedAt": "2026-12",
+    "sources": [
+      {
+        "url": "https://corp.zozo.com/news/20261202-007705/",
+        "title": "ZOZOTOWN、商品選びをサポートする生成AI機能を提供開始",
+        "publisher": "ZOZO",
+        "publishedAt": "2026-12-02",
+        "kind": "当事者の発表"
+      }
+    ],
+    "checkedAt": "2026-12-03",
+    "firstVersion": "2026-12-03",
+    "lastChangedVersion": "2026-12-03"
+  },
+  {
     "id": "3097-0001",
     "code": "3097",
     "name": "物語コーポレーション",
@@ -43896,6 +44008,63 @@
     "checkedAt": "2026-11-17",
     "firstVersion": "2026-11-17",
     "lastChangedVersion": "2026-11-17"
+  },
+  {
+    "id": "4385-0006",
+    "code": "4385",
+    "name": "メルカリ",
+    "industry33": "情報・通信業",
+    "market": "プライム",
+    "kind": "活用事例",
+    "title": "AI前提の新サービスを試しに出す場「mercari0」を始め、利用履歴から商品を薦めてAIと会話で比べられる「Q by mercari0」を出す",
+    "summary": "メルカリが2026年12月2日、AIを前提に一から作るサービスを早めに出す場「mercari0」を始めた。第一弾のベータ版「Q by mercari0」は、メルカリでの利用履歴から合いそうな商品を薦め、AIとの会話で詳しい情報を聞いたり比べたりでき、薦めた理由も示す。商品の説明・比較・理由はAIが作る。",
+    "problem": "生成AIでサービスの形が変わりつつある一方、AIでどう本当の価値を届けるかは手探りで、利用者も使うまで良さが分かりにくい。",
+    "approach": "完成を待たずベータ版として公開し、使われ方から学んで短い間隔で直し、手応えが無ければ作り変えるか終える方針。メルカリのアカウントでそのまま使え、Web版で日本語・英語に対応する。",
+    "outcome": "",
+    "limitations": "AIが作る説明・比較・理由には誤りがあり得るため、買う前にメルカリの商品ページで価格や状態を確かめるよう求めている。ベータ版で、変更・停止・終了があり得る。",
+    "areaMain": "営業・マーケティング",
+    "areas": [
+      "営業・マーケティング",
+      "顧客対応・問い合わせ"
+    ],
+    "useMain": "対話での応対",
+    "uses": [
+      "対話での応対",
+      "検索・質問への回答",
+      "文章の作成・下書き"
+    ],
+    "audience": "顧客向けの製品・サービス",
+    "scope": "不明",
+    "stage": "実証・試行",
+    "policyTypes": [],
+    "providers": [
+      "非公表"
+    ],
+    "products": [
+      "mercari0",
+      "Q by mercari0"
+    ],
+    "publishedAt": "2026-12-02",
+    "startedAt": "2026-12",
+    "sources": [
+      {
+        "url": "https://about.mercari.com/press/news/articles/20261202_mercari0/",
+        "title": "メルカリ、新しいAIサービスを\"かたち\"にする場「mercari0」を始動",
+        "publisher": "メルカリ",
+        "publishedAt": "2026-12-02",
+        "kind": "当事者の発表"
+      },
+      {
+        "url": "https://prtimes.jp/main/html/rd/p/000000599.000026386.html",
+        "title": "メルカリ、新しいAIサービスを\"かたち\"にする場「mercari0」を始動",
+        "publisher": "メルカリ（PR TIMES）",
+        "publishedAt": "2026-12-02",
+        "kind": "当事者の発表"
+      }
+    ],
+    "checkedAt": "2026-12-03",
+    "firstVersion": "2026-12-03",
+    "lastChangedVersion": "2026-12-03"
   },
   {
     "id": "4386-0001",
@@ -103597,6 +103766,54 @@
     "lastChangedVersion": "2026-10-21"
   },
   {
+    "id": "8306-0013",
+    "code": "8306",
+    "name": "三菱ＵＦＪフィナンシャル・グループ",
+    "industry33": "銀行業",
+    "market": "プライム",
+    "kind": "活用事例",
+    "title": "AWSを主なAIの提供元の一つに選び、三菱UFJ銀行で Amazon Bedrock の環境と、開発向けに Claude Code を使える環境を整える",
+    "summary": "MUFGが社員みながAIを使う会社への変革に向け、AWSを主なAIの提供元の一つに選んだとAWSが発表した。三菱UFJ銀行は、銀行のセキュリティの決まりを守りながらAPIで生成AIを使える Amazon Bedrock の環境を業務の効率化のために整え、システム開発では Amazon Bedrock 経由で Claude Code を使う環境も作って活用を進めている。",
+    "problem": "",
+    "approach": "Amazon Bedrock などを使う機能を、業務のオペレーションとシステム開発に広げる。",
+    "outcome": "",
+    "limitations": "出典は提供会社（AWS）の発表で、MUFGの当事者の発表は見つからない。利用の人数や効果の数字は書かれていない。",
+    "areaMain": "ソフトウェア開発・IT",
+    "areas": [
+      "ソフトウェア開発・IT"
+    ],
+    "useMain": "コード生成",
+    "uses": [
+      "コード生成"
+    ],
+    "audience": "社内の業務",
+    "scope": "不明",
+    "stage": "本番運用",
+    "policyTypes": [],
+    "providers": [
+      "AWS",
+      "Anthropic"
+    ],
+    "products": [
+      "Amazon Bedrock",
+      "Claude Code"
+    ],
+    "publishedAt": "2026-12-01",
+    "startedAt": "",
+    "sources": [
+      {
+        "url": "https://prtimes.jp/main/html/rd/p/000002227.000004612.html",
+        "title": "MUFG、全従業員がAIを使いこなす「AIネイティブ企業」へ— AWSと組み生成AIの活用を加速",
+        "publisher": "アマゾンジャパン合同会社（PR TIMES）",
+        "publishedAt": "2026-12-01",
+        "kind": "提供企業の導入事例"
+      }
+    ],
+    "checkedAt": "2026-12-03",
+    "firstVersion": "2026-12-03",
+    "lastChangedVersion": "2026-12-03"
+  },
+  {
     "id": "8308-0001",
     "code": "8308",
     "name": "りそなホールディングス",
@@ -110689,6 +110906,63 @@
     "checkedAt": "2026-12-02",
     "firstVersion": "2026-12-02",
     "lastChangedVersion": "2026-12-02"
+  },
+  {
+    "id": "8411-0015",
+    "code": "8411",
+    "name": "みずほフィナンシャルグループ",
+    "industry33": "銀行業",
+    "market": "プライム",
+    "kind": "活用事例",
+    "title": "数千規模を見込むAIエージェントのため、Kong AI Gateway でLLMや業務システムへの接続の権限とLLMの利用量・コストをまとめて管理する",
+    "summary": "みずほFGは、Dify Enterprise で現場の社員が作るAIエージェントが増えることに備え、Kong Konnect と Kong AI Gateway で接続を管理する共通の基盤を整えている。エージェントと社内システムをつなぐ所に共通の関門を置いて権限や接続の決まりを一か所で当て、Dify Enterprise のエージェントからLLMへの通信を通して、アプリや利用者ごとのトークンの量をつかむ。",
+    "problem": "AIエージェントが増えると、どのシステムにどんな権限で入れるかや、LLMの利用量とコストを、1つずつ別に管理するのでは追いつかない。",
+    "approach": "2026年6月にKong製品の利用契約を結び、導入を進めている。みずほWiz Base とほかのIT基盤をまたぐ接続にも使う。",
+    "outcome": "",
+    "limitations": "出典は提供会社（Kong）の発表とそれを伝えた記事で、みずほFGの当事者の発表は見つからない。MCPやA2Aへの対応、処理の安いモデルへの自動の振り分けは今後の可能性として書かれている。",
+    "areaMain": "ソフトウェア開発・IT",
+    "areas": [
+      "ソフトウェア開発・IT"
+    ],
+    "useMain": "業務の自動化・AIエージェント",
+    "uses": [
+      "業務の自動化・AIエージェント"
+    ],
+    "audience": "社内の業務",
+    "scope": "不明",
+    "stage": "導入を発表",
+    "policyTypes": [],
+    "providers": [
+      "海外のその他の企業",
+      "オープンソース"
+    ],
+    "products": [
+      "Kong AI Gateway",
+      "Kong Konnect",
+      "Dify Enterprise",
+      "みずほWiz Base"
+    ],
+    "publishedAt": "2026-11-04",
+    "startedAt": "2026-06",
+    "sources": [
+      {
+        "url": "https://jp.konghq.com/news/kong-mizuho-ai-gateway",
+        "title": "Kong、みずほフィナンシャルグループの数千規模のAIエージェント活用を支える接続管理基盤にKong AI Gatewayを提供",
+        "publisher": "Kong",
+        "publishedAt": "2026-11-04",
+        "kind": "提供企業の導入事例"
+      },
+      {
+        "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news038.html",
+        "title": "みずほFGが構想する「数千体のAIエージェント」、アクセス権限から利用コストまでをどう管理？",
+        "publisher": "@IT（ITmedia）",
+        "publishedAt": "2026-12-02",
+        "kind": "報道"
+      }
+    ],
+    "checkedAt": "2026-12-03",
+    "firstVersion": "2026-12-03",
+    "lastChangedVersion": "2026-12-03"
   },
   {
     "id": "8416-0001",

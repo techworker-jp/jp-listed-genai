@@ -844,10 +844,15 @@
         "url": "https://www.shimz.co.jp/company/about/news-release/2026/2026015.html",
         "title": "建設現場のAXを加速させる「AI施工管理システム」を構築",
         "publishedAt": "2026-05-20"
+      },
+      {
+        "url": "https://www.skillupai.com/success_stories/shimizu2/",
+        "title": "AI推進3組織が2ヶ月でAIエージェントを自ら構築──「何ができて、何に向いているのか」を見極め、全社活用への道筋を描く",
+        "publishedAt": "2026-11-17"
       }
     ],
-    "checkedAt": "2026-10-19",
-    "caseCount": 4,
+    "checkedAt": "2026-12-03",
+    "caseCount": 5,
     "yuhoYears": []
   },
   {
@@ -6205,10 +6210,15 @@
         "url": "https://corp.zozo.com/news/20260427-007558/",
         "title": "LINE公式アカウント「ZOZOの似合うコーデAI ラボくん」開設",
         "publishedAt": "2026-04-27"
+      },
+      {
+        "url": "https://corp.zozo.com/news/20261202-007705/",
+        "title": "ZOZOTOWN、商品選びをサポートする生成AI機能を提供開始",
+        "publishedAt": "2026-12-02"
       }
     ],
-    "checkedAt": "2026-10-20",
-    "caseCount": 5,
+    "checkedAt": "2026-12-03",
+    "caseCount": 6,
     "yuhoYears": []
   },
   {
@@ -12722,10 +12732,15 @@
         "url": "https://www.itmedia.co.jp/business/articles/2611/16/news031.html",
         "title": "メルカリ、アプリ開発「2日→数十分」へ　直面したAI時代の“意外な課題”とは？",
         "publishedAt": "2026-11-16"
+      },
+      {
+        "url": "https://about.mercari.com/press/news/articles/20261202_mercari0/",
+        "title": "メルカリ、新しいAIサービスを\"かたち\"にする場「mercari0」を始動",
+        "publishedAt": "2026-12-02"
       }
     ],
-    "checkedAt": "2026-11-17",
-    "caseCount": 5,
+    "checkedAt": "2026-12-03",
+    "caseCount": 6,
     "yuhoYears": [
       2025
     ]
@@ -29817,10 +29832,15 @@
         "url": "https://www.itmedia.co.jp/enterprise/articles/2608/21/news019.html",
         "title": "業務標準化の手間を9割減 三菱UFJ銀行は生成AIに「業務知識」をどう教えた?：AWS Summit Japan 2026",
         "publishedAt": "2026-08-21"
+      },
+      {
+        "url": "https://prtimes.jp/main/html/rd/p/000002227.000004612.html",
+        "title": "MUFG、全従業員がAIを使いこなす「AIネイティブ企業」へ— AWSと組み生成AIの活用を加速",
+        "publishedAt": "2026-12-01"
       }
     ],
-    "checkedAt": "2026-10-20",
-    "caseCount": 12,
+    "checkedAt": "2026-12-03",
+    "caseCount": 13,
     "yuhoYears": []
   },
   {
@@ -31024,13 +31044,18 @@
         "publishedAt": "2026-10-06"
       },
       {
+        "url": "https://jp.konghq.com/news/kong-mizuho-ai-gateway",
+        "title": "Kong、みずほフィナンシャルグループの数千規模のAIエージェント活用を支える接続管理基盤にKong AI Gatewayを提供",
+        "publishedAt": "2026-11-04"
+      },
+      {
         "url": "https://news.mynavi.jp/techplus/article/20261201-5448812/",
         "title": "楽天とみずほFGはAIエージェントをどのように活用しているのか？ Databricksが示す「4つのC」とデータ基盤",
         "publishedAt": "2026-12-01"
       }
     ],
-    "checkedAt": "2026-12-02",
-    "caseCount": 14,
+    "checkedAt": "2026-12-03",
+    "caseCount": 15,
     "yuhoYears": []
   },
   {
