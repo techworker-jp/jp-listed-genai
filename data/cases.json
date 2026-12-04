@@ -12920,6 +12920,59 @@
     "lastChangedVersion": "2026-10-21"
   },
   {
+    "id": "2269-0003",
+    "code": "2269",
+    "name": "明治ホールディングス",
+    "industry33": "食料品",
+    "market": "プライム",
+    "kind": "全社方針",
+    "title": "Meiji Seika ファルマが社内チャットボットをAllganizeの生成AI基盤に替え、業務別の生成AIアプリを50以上作って全本部で使う",
+    "summary": "従業員3,000人弱の全員が使う前提の社内チャットボットを作り直す際に「Alli LLM App Market」を採り入れ、1年かからずに全本部へ広げた。研究開発から営業まで、業務ごとの生成AIアプリを50以上作って使っている。",
+    "problem": "",
+    "approach": "回答の根拠にした参照元が分かりやすい点などを評価して採用した。現場の部門と情報システム部が一緒になり、現場の課題に合わせて使い道を作る。MRの活動報告をDeep Researchで分析し示唆を引き出すといった専門業務にも使う。",
+    "outcome": "",
+    "limitations": "提供会社（Allganize）のセミナー告知の中の紹介で、当事者の発表ではない。利用率や効果の数値は書かれていない。",
+    "areaMain": "全社共通（業務を特定しない）",
+    "areas": [
+      "全社共通（業務を特定しない）",
+      "研究開発",
+      "営業・マーケティング"
+    ],
+    "useMain": "検索・質問への回答",
+    "uses": [
+      "検索・質問への回答",
+      "データ分析"
+    ],
+    "audience": "社内の業務",
+    "scope": "全社",
+    "stage": "全社展開",
+    "policyTypes": [
+      "全社への導入"
+    ],
+    "providers": [
+      "海外のその他の企業"
+    ],
+    "products": [
+      "Alli LLM App Market",
+      "Allganize",
+      "Deep Research"
+    ],
+    "publishedAt": "2026-12-03",
+    "startedAt": "",
+    "sources": [
+      {
+        "url": "https://prtimes.jp/main/html/rd/p/000000111.000034106.html",
+        "title": "Allganize、50以上の業務特化型生成AIアプリを活用するMeiji Seika ファルマを迎え、全社展開の実践セミナーを12月16日開催",
+        "publisher": "Allganize Japan（PR TIMES）",
+        "publishedAt": "2026-12-03",
+        "kind": "提供企業の導入事例"
+      }
+    ],
+    "checkedAt": "2026-12-05",
+    "firstVersion": "2026-12-05",
+    "lastChangedVersion": "2026-12-05"
+  },
+  {
     "id": "2270-0001",
     "code": "2270",
     "name": "雪印メグミルク",
@@ -102509,6 +102562,63 @@
     "lastChangedVersion": "2026-10-21"
   },
   {
+    "id": "8303-0005",
+    "code": "8303",
+    "name": "ＳＢＩ新生銀行",
+    "industry33": "銀行業",
+    "market": "プライム",
+    "kind": "活用事例",
+    "title": "Bright 60 の専用電話窓口に、普段の言葉で話すと答える音声AI「Recho AI Voice Agent」を入れる",
+    "summary": "Rechoの音声AIを入れて「Bright 60 専用 AI 窓口」を2026年2月に開いた。メニューを選ばせる従来のボイスボットと違い、顧客が普段どおりに話した言葉から用件をくみ取って答える。RechoとSBI新生銀行の電話の生成AIの取り組みが、生成AI大賞2026のファイナリストに選ばれた。",
+    "problem": "電話の問い合わせが年に約30万件あり、混み合うと待ち時間が長くなっていた。24時間の対応もできていなかった。",
+    "approach": "約3,000件を対象にした2025年10〜11月のPoCで、主なFAQの範囲で対話の正答率が99％を超えたことを確かめてから導入を決めた。話す速さの調整や大事な点の復唱を入れ、回答の精度を管理する体制も整えた。",
+    "outcome": "",
+    "limitations": "当行の発表は「自然対話型音声AI」と書き、生成AIの語は無い。生成AIと明記するのは生成AI大賞2026のファイナリスト一覧の題（Recho・SBI新生銀行の電話の生成AI）で、この窓口と同じ取り組みかは題からの読み取り。一般の窓口への展開はこれから考えるとしている。",
+    "areaMain": "顧客対応・問い合わせ",
+    "areas": [
+      "顧客対応・問い合わせ"
+    ],
+    "useMain": "対話での応対",
+    "uses": [
+      "対話での応対"
+    ],
+    "audience": "顧客向けの製品・サービス",
+    "scope": "1部署・1業務",
+    "stage": "導入を発表",
+    "policyTypes": [],
+    "providers": [
+      "国内のAI企業"
+    ],
+    "products": [
+      "Recho AI Voice Agent",
+      "Recho",
+      "Bright 60",
+      "Bright 60 専用 AI 窓口",
+      "生成AI大賞2026"
+    ],
+    "publishedAt": "2026-02-02",
+    "startedAt": "2026-02",
+    "sources": [
+      {
+        "url": "https://corp.sbishinseibank.co.jp/ja/news/news/20260202b/main/01/link/260202_AID_B60.pdf",
+        "title": "“電話で話すだけ”の AI 体験、Bright 60 専用電話窓口に導入",
+        "publisher": "SBI新生銀行・Recho",
+        "publishedAt": "2026-02-02",
+        "kind": "当事者の発表"
+      },
+      {
+        "url": "https://prtimes.jp/main/html/rd/p/000000020.000136396.html",
+        "title": "【生成AI大賞2026】2026年の生成AI活用の最前線 、ファイナリスト8組が決定",
+        "publisher": "Generative AI Japan（PR TIMES）",
+        "publishedAt": "2026-12-03",
+        "kind": "報道"
+      }
+    ],
+    "checkedAt": "2026-12-05",
+    "firstVersion": "2026-12-05",
+    "lastChangedVersion": "2026-12-05"
+  },
+  {
     "id": "8304-0001",
     "code": "8304",
     "name": "あおぞら銀行",
@@ -102907,7 +103017,7 @@
     "title": "neoAIのAI基盤「neoAI Chat」をグループの全社で使い、neoAIとの提携で業務の流れへの組み込みを進める",
     "summary": "あおぞら銀行グループはneoAIの「neoAI Chat」を全社で使い、多くの作業をAIに置き換えてきた。2026年7月にneoAIと資本業務提携を結び、生成AIを業務の流れに組み込むことを急ぐ。統合報告書2026では、「Blue Intelligence」「neoAI Chatクラウド」などのAIツールを入れ、情報収集や資料づくりのやり方を変えているとした。",
     "problem": "",
-    "approach": "データとAIの活用をフェーズに分けて進め、2023〜2025年度にあおぞらLLM・エッジAI（音声データの活用）・グループ専用のクラウドAIを入れた。2026年度からは法人の契約書や営業日報などのデータの統合とAIガバナンスの強化を進める。",
+    "approach": "データとAIの活用をフェーズに分けて進め、2023〜2025年度にあおぞらLLM・エッジAI（音声データの活用）・グループ専用のクラウドAIを入れた。2026年度からは法人の契約書や営業日報などのデータの統合とAIガバナンスの強化を進める。2026年12月の金融IT EXPOの講演では、業務システムとつないだ法人営業の支援を紹介するとした。",
     "outcome": "",
     "limitations": "DXマガジンは、2026年2月に全社導入し、法人営業の支援や社内マニュアルの検索など500を超える作業をAIに置き換えていると報じた。当事者の資料ではこの数を確かめられない。",
     "areaMain": "全社共通（業務を特定しない）",
@@ -102932,7 +103042,8 @@
     "products": [
       "neoAI Chat",
       "neoAI Chatクラウド",
-      "Blue Intelligence"
+      "Blue Intelligence",
+      "金融IT EXPO"
     ],
     "publishedAt": "2026-07-09",
     "startedAt": "",
@@ -102957,11 +103068,18 @@
         "publisher": "DXマガジン",
         "publishedAt": "2026-07-25",
         "kind": "報道"
+      },
+      {
+        "url": "https://prtimes.jp/main/html/rd/p/000000070.000109048.html",
+        "title": "neoAI、「金融IT EXPO 2026」であおぞら銀行と共同講演",
+        "publisher": "neoAI（PR TIMES）",
+        "publishedAt": "2026-12-04",
+        "kind": "提供企業の導入事例"
       }
     ],
-    "checkedAt": "2026-10-20",
+    "checkedAt": "2026-12-05",
     "firstVersion": "2026-10-21",
-    "lastChangedVersion": "2026-10-21"
+    "lastChangedVersion": "2026-12-05"
   },
   {
     "id": "8304-0010",
@@ -105322,6 +105440,59 @@
     "checkedAt": "2026-10-20",
     "firstVersion": "2026-10-21",
     "lastChangedVersion": "2026-10-21"
+  },
+  {
+    "id": "8316-0011",
+    "code": "8316",
+    "name": "三井住友フィナンシャルグループ",
+    "industry33": "銀行業",
+    "market": "プライム",
+    "kind": "活用事例",
+    "title": "NECの Claude Code を使うシステム刷新の手法を日本総研に先行して適用し、コーディングとテストの工数を約70％減らす",
+    "summary": "NECが12月に始めた、Claude Code向けのCode Modernization Pluginを使うモダナイゼーションのサービスを、NECが日本総研との包括的業務提携の一環として先行して適用した。日本総研はNECとAI駆動開発に共同で取り組んできたとしている。",
+    "problem": "",
+    "approach": "既存システムの分析からコードの生成・変換までをClaudeで支え、生成したコードをClaudeが自動で検査する工程と、守るべきルールを組み込んだハーネスを開発の流れに入れる。AIの生成内容と根拠をログに残し、人が後で確かめられるようにする。",
+    "outcome": "コーディングとテストの工程で、従来の手法と比べて工数が約70％減り、期間が3分の1になったことが確かめられた。日本総研は、AI駆動開発でSMBCグループのIT変革を速めるとしている。",
+    "limitations": "NECのサービス提供の発表の中の記述で、適用したシステムの名前や規模は書かれていない。",
+    "areaMain": "ソフトウェア開発・IT",
+    "areas": [
+      "ソフトウェア開発・IT"
+    ],
+    "useMain": "コード生成",
+    "uses": [
+      "コード生成",
+      "チェック・審査"
+    ],
+    "audience": "社内の業務",
+    "scope": "不明",
+    "stage": "実証・試行",
+    "policyTypes": [],
+    "providers": [
+      "Anthropic"
+    ],
+    "products": [
+      "Claude Code",
+      "Claude",
+      "Code Modernization Plugin",
+      "BluStellar Modernization",
+      "BluStellar",
+      "AI Augmented開発",
+      "AIネイティブ開発"
+    ],
+    "publishedAt": "2026-12-04",
+    "startedAt": "",
+    "sources": [
+      {
+        "url": "https://jpn.nec.com/press/202612/20261204_01.html",
+        "title": "NEC、Anthropic社の「Claude Code」を活用したモダナイゼーションサービスを提供開始",
+        "publisher": "NEC",
+        "publishedAt": "2026-12-04",
+        "kind": "提供企業の導入事例"
+      }
+    ],
+    "checkedAt": "2026-12-05",
+    "firstVersion": "2026-12-05",
+    "lastChangedVersion": "2026-12-05"
   },
   {
     "id": "8331-0001",
@@ -128871,6 +129042,61 @@
     "lastChangedVersion": "2026-11-28"
   },
   {
+    "id": "9433-0008",
+    "code": "9433",
+    "name": "ＫＤＤＩ",
+    "industry33": "情報・通信業",
+    "market": "プライム",
+    "kind": "活用事例",
+    "title": "Ponta パスの新しい機能の開発に、Claude Code を使うAI駆動開発（AI-DLC）を取り入れ、API 17本を5営業日で作る",
+    "summary": "2026年10月に始めた「Ponta パス ポイントプレミアム交換」の開発で、KDDIとmedibaの3名がAIと組み、API 17本を5営業日で作った。Amazon Bedrock 経由の Claude Code を使い、IssueからPRまでをAIが自動で回す。",
+    "problem": "AI駆動開発のやり方が人ごとに違うとノウハウが属人化すると見て、チーム全体でそろえて使える方法を探していた。使い始めると、覚えることの多さ、意図と違う成果物、承認の回数、成果物の多さが課題になった。",
+    "approach": "2026年3月にAWSのAI-DLC Unicorn Gymで試した。aidlc-workflowsの中核は変えずに、API用のスコープや社内のルールを足した独自のハーネスを作り、横断チームが現場に入って支えた。人はAPI契約の確認、AIが止まった時の判断、最後のレビューを担う。",
+    "outcome": "AI-DLCを使わない場合の見積もり（ファンクションポイント法）と比べ、工数が約8割減った。コミットは535、起票したIssueは196件、本体のコードは約2.7万行、単体テストは1,123ケース。",
+    "limitations": "工数の比較は、仕様と基本設計が決まった後からローカルでの動作確認までの工程で、検証環境へのデプロイ以降は含まない。AWSのブログで、KDDIの社員とAWSの担当者が共同で書いたもの。",
+    "areaMain": "ソフトウェア開発・IT",
+    "areas": [
+      "ソフトウェア開発・IT"
+    ],
+    "useMain": "コード生成",
+    "uses": [
+      "コード生成",
+      "業務の自動化・AIエージェント"
+    ],
+    "audience": "社内の業務",
+    "scope": "1部署・1業務",
+    "stage": "本番運用",
+    "policyTypes": [],
+    "providers": [
+      "Anthropic",
+      "AWS"
+    ],
+    "products": [
+      "Claude Code",
+      "Amazon Bedrock",
+      "AI-DLC",
+      "aidlc-workflows",
+      "AI-DLC Unicorn Gym",
+      "Ponta パス",
+      "Ponta パス ポイントプレミアム交換",
+      "mediba"
+    ],
+    "publishedAt": "2026-12-03",
+    "startedAt": "2026-07",
+    "sources": [
+      {
+        "url": "https://aws.amazon.com/jp/blogs/news/kddi-ponta-pass-ai-dlc/",
+        "title": "KDDI が Ponta パスの商用開発で AI-DLC を実践、API 17 本を 5 営業日で開発",
+        "publisher": "AWS（Amazon Web Services ブログ）",
+        "publishedAt": "2026-12-03",
+        "kind": "提供企業の導入事例"
+      }
+    ],
+    "checkedAt": "2026-12-05",
+    "firstVersion": "2026-12-05",
+    "lastChangedVersion": "2026-12-05"
+  },
+  {
     "id": "9434-0001",
     "code": "9434",
     "name": "ソフトバンク",
@@ -135018,6 +135244,61 @@
     "checkedAt": "2026-10-20",
     "firstVersion": "2026-10-21",
     "lastChangedVersion": "2026-10-21"
+  },
+  {
+    "id": "9843-0002",
+    "code": "9843",
+    "name": "ニトリホールディングス",
+    "industry33": "小売業",
+    "market": "プライム",
+    "kind": "活用事例",
+    "title": "BigQuery の会話型分析とエージェントで、売上などのデータを普段の言葉で聞いて取り出せる分析アプリを内製する",
+    "summary": "BigQueryのConversational Analytics APIとBigQueryのエージェントで、自然な言葉の質問に統計データやグラフで答える分析アプリを社内で作った。作成者しか読めなかったデータ抽出のジョブも、GeminiでDataform形式に変えて移した。",
+    "problem": "分析の環境を用意しても、実際に扱えるのは限られた人だった。BIツールのクエリ費用やライセンス費用も重かった。列名が略語だらけでAIがデータの意味を読めず、作成者しか分からない抽出ジョブも溜まっていた。",
+    "approach": "BIツールの役割を定型の参照と自由な探索に分け、探索はCloud Run上の会話型分析アプリとして内製した。売上系の10〜20本のテーブルに説明を手で書き足し、社内用語や区分値はKnowledge Catalogの用語集に登録した。",
+    "outcome": "人が書くのが難しい併売の抽出のようなクエリも、AIが自動で作れるようになった。移したジョブは「Ask agent」で処理の中身を説明させたり、データの結合の妥当さを指摘させたりできる。",
+    "limitations": "Google Cloud の顧客事例（取材記事）。利用者の数や時間の削減の数値は書かれていない。",
+    "areaMain": "全社共通（業務を特定しない）",
+    "areas": [
+      "全社共通（業務を特定しない）",
+      "ソフトウェア開発・IT"
+    ],
+    "useMain": "データ分析",
+    "uses": [
+      "データ分析",
+      "コード生成"
+    ],
+    "audience": "社内の業務",
+    "scope": "不明",
+    "stage": "本番運用",
+    "policyTypes": [],
+    "providers": [
+      "Google"
+    ],
+    "products": [
+      "BigQuery",
+      "Conversational Analytics API",
+      "BigQuery のエージェント",
+      "Gemini",
+      "Cloud Run",
+      "Knowledge Catalog",
+      "Dataform",
+      "Ask agent"
+    ],
+    "publishedAt": "2026-12-04",
+    "startedAt": "2025",
+    "sources": [
+      {
+        "url": "https://cloud.google.com/blog/ja/topics/customers/nitori-holdings-advances-its-data-infrastructure-through-agents-and-conversational-analytics",
+        "title": "ニトリホールディングス: BigQuery のエージェントや会話型分析機能でデータ基盤の進化し、全社活用を加速",
+        "publisher": "Google Cloud",
+        "publishedAt": "2026-12-04",
+        "kind": "提供企業の導入事例"
+      }
+    ],
+    "checkedAt": "2026-12-05",
+    "firstVersion": "2026-12-05",
+    "lastChangedVersion": "2026-12-05"
   },
   {
     "id": "9861-0001",
