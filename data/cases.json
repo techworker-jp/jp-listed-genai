@@ -107485,6 +107485,57 @@
     "lastChangedVersion": "2026-11-21"
   },
   {
+    "id": "8354-0015",
+    "code": "8354",
+    "name": "ふくおかフィナンシャルグループ",
+    "industry33": "銀行業",
+    "market": "プライム",
+    "kind": "活用事例",
+    "title": "Claude Code などでのAI駆動開発に合わせ、LLMの利用を一か所で管理するAIゲートウェイを入れる",
+    "summary": "みんなの銀行のシステムを作るグループ会社のゼロバンク・デザインファクトリーが、Claude Code などを使った開発の広がりに合わせ、Kong Konnect と Kong AI Gateway を採用した。LLMへの出入りを一元化し、利用量と費用の見える化、トークン量の上限、監査用の記録、個人情報を伏せる対策を行う。",
+    "problem": "開発でのAI利用が広がり、利用者が増えてLLMの費用が見込みより早く膨らんだ。金融機関として監査の記録が要る一方、記録を見られる範囲の管理も課題だった。",
+    "approach": "行員向けシステムで前から使っていたKongのオープンソース版を土台に、商用版へ移りつつAIの管理まで広げた。まず開発者のAI駆動開発から始め、組織・チームごとに日や週の単位でトークン量を抑える。",
+    "outcome": "",
+    "limitations": "今後は業務効率化でLLMを使う一般の従業員や、アプリで顧客に向けたAIエージェントにも広げることを検討している段階。Kong日本法人の2026年10月28日の発表を基にした報道で、Kongの公式サイトの発表は取得できなかった。",
+    "areaMain": "ソフトウェア開発・IT",
+    "areas": [
+      "ソフトウェア開発・IT",
+      "法務・審査・リスク"
+    ],
+    "useMain": "コード生成",
+    "uses": [
+      "コード生成"
+    ],
+    "audience": "社内の業務",
+    "scope": "1部署・1業務",
+    "stage": "導入を発表",
+    "policyTypes": [],
+    "providers": [
+      "Anthropic",
+      "海外のその他の企業"
+    ],
+    "products": [
+      "Claude Code",
+      "Kong Konnect",
+      "Kong AI Gateway",
+      "Google Cloud"
+    ],
+    "publishedAt": "2026-12-07",
+    "startedAt": "",
+    "sources": [
+      {
+        "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news018.html",
+        "title": "AI駆動開発で陥る「誰がどれほどLLMを使ったのか不明」、みんなの銀行はどう対処？",
+        "publisher": "@IT",
+        "publishedAt": "2026-12-07",
+        "kind": "報道"
+      }
+    ],
+    "checkedAt": "2026-12-08",
+    "firstVersion": "2026-12-08",
+    "lastChangedVersion": "2026-12-08"
+  },
+  {
     "id": "8358-0001",
     "code": "8358",
     "name": "スルガ銀行",
@@ -130955,6 +131006,51 @@
     "checkedAt": "2026-10-20",
     "firstVersion": "2026-10-21",
     "lastChangedVersion": "2026-10-21"
+  },
+  {
+    "id": "9503-0005",
+    "code": "9503",
+    "name": "関西電力",
+    "industry33": "電気・ガス業",
+    "market": "プライム",
+    "kind": "活用事例",
+    "title": "会議資料に批判役と肯定役のAIエージェントが良い点・悪い点を3つずつ返し、経営の判断を支える",
+    "summary": "経営の意思決定を支える取り組みとして、資料を読ませると欠点を3つ挙げる「AI悪魔の代弁者」と、長所を挙げる「AI天使の代弁者」を会議に加えている。経営層の目線を入れた「AI社長」で企画書を出す前に相談でき、IT戦略室長の講演資料などを覚えさせた分身AIで部下が事前に資料を直している。",
+    "problem": "",
+    "approach": "批判役のAIの指摘が鋭かったため、長所を挙げる役のAIも用意し、両方を会議に参加させて議論を活発にしている。",
+    "outcome": "",
+    "limitations": "AIの意見は参考にとどめ、決断と結果の責任は人が負うとしている。2026年11月18日の講演を基にした報道で、会社の公式の発表は見つからなかった。使っているAIの製品・提供元は書かれていない。",
+    "areaMain": "全社共通（業務を特定しない）",
+    "areas": [
+      "全社共通（業務を特定しない）"
+    ],
+    "useMain": "チェック・審査",
+    "uses": [
+      "チェック・審査",
+      "業務の自動化・AIエージェント"
+    ],
+    "audience": "社内の業務",
+    "scope": "不明",
+    "stage": "本番運用",
+    "policyTypes": [],
+    "providers": [
+      "非公表"
+    ],
+    "products": [],
+    "publishedAt": "2026-12-07",
+    "startedAt": "",
+    "sources": [
+      {
+        "url": "https://www.itmedia.co.jp/business/articles/2612/07/news012.html",
+        "title": "関西電力の会議には「悪魔」がいる……AIが「ダメ出し3連発」 “脱JTC”目指すユニークなDX戦略とは？",
+        "publisher": "ITmedia ビジネスオンライン",
+        "publishedAt": "2026-12-07",
+        "kind": "報道"
+      }
+    ],
+    "checkedAt": "2026-12-08",
+    "firstVersion": "2026-12-08",
+    "lastChangedVersion": "2026-12-08"
   },
   {
     "id": "9504-0001",

@@ -30377,6 +30377,11 @@
         "publishedAt": "2026-11-17"
       },
       {
+        "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news018.html",
+        "title": "AI駆動開発で陥る「誰がどれほどLLMを使ったのか不明」、みんなの銀行はどう対処？",
+        "publishedAt": "2026-12-07"
+      },
+      {
         "url": "https://special.nikkeibp.co.jp/atclh/ONB/26/pwc0220/",
         "title": "ふくおかフィナンシャルグループが「審査サポートAI」で目指す融資DXの姿",
         "publishedAt": ""
@@ -30387,8 +30392,8 @@
         "publishedAt": ""
       }
     ],
-    "checkedAt": "2026-11-21",
-    "caseCount": 14,
+    "checkedAt": "2026-12-08",
+    "caseCount": 15,
     "yuhoYears": []
   },
   {
@@ -35527,10 +35532,15 @@
         "url": "https://www.kepco.co.jp/share_corporate/pdf/2025/report2025_18.pdf",
         "title": "関西電力グループ 統合報告書2025（DX戦略・DX具体事例）",
         "publishedAt": "2025"
+      },
+      {
+        "url": "https://www.itmedia.co.jp/business/articles/2612/07/news012.html",
+        "title": "関西電力の会議には「悪魔」がいる……AIが「ダメ出し3連発」 “脱JTC”目指すユニークなDX戦略とは？",
+        "publishedAt": "2026-12-07"
       }
     ],
-    "checkedAt": "2026-10-20",
-    "caseCount": 4,
+    "checkedAt": "2026-12-08",
+    "caseCount": 5,
     "yuhoYears": []
   },
   {
