@@ -14997,10 +14997,15 @@
         "url": "https://www.lycorp.co.jp/ja/news/release/020994/",
         "title": "Yahoo!ショッピング、「ブラックフライデー」のおトクな買い方をAIが提案する「あなただけのAIおトクスケジュール」を提供開始",
         "publishedAt": "2026-11-19"
+      },
+      {
+        "url": "https://www.lycorp.co.jp/ja/news/release/021048/",
+        "title": "LINEヤフー、新サービス「Maproom」を本日提供開始",
+        "publishedAt": "2026-12-09"
       }
     ],
-    "checkedAt": "2026-11-21",
-    "caseCount": 11,
+    "checkedAt": "2026-12-11",
+    "caseCount": 12,
     "yuhoYears": [
       2025
     ]
@@ -19964,6 +19969,24 @@
     ]
   },
   {
+    "code": "6181",
+    "name": "タメニー",
+    "industry33": "サービス業",
+    "market": "グロース",
+    "stage": "検討・計画",
+    "firstPublishedAt": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://prtimes.jp/main/html/rd/p/000000002.000183504.html",
+        "title": "企業の86%が直面「社員がAIを使わない壁」を25ファネル×カスタマーサクセスで解決。AI定着支援『つかえるAI』提供開始。東証上場企業2社の支援事例公開。",
+        "publishedAt": "2026-12-09"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "caseCount": 1,
+    "yuhoYears": []
+  },
+  {
     "code": "6183",
     "name": "ベルシステム２４ホールディングス",
     "industry33": "サービス業",
@@ -24678,13 +24701,18 @@
         "publishedAt": "2024-07"
       },
       {
+        "url": "https://news.mynavi.jp/techplus/article/20261209-5512357/",
+        "title": "日産自動車はAIで経営をどう変える？ 1万人超が使うデータ基盤とCEO直下の専門組織",
+        "publishedAt": "2026-12-09"
+      },
+      {
         "url": "https://aws.amazon.com/jp/solutions/case-studies/nissan-2025/",
         "title": "日産自動車株式会社 導入事例（AWS）",
         "publishedAt": ""
       }
     ],
-    "checkedAt": "2026-10-20",
-    "caseCount": 2,
+    "checkedAt": "2026-12-11",
+    "caseCount": 3,
     "yuhoYears": []
   },
   {
@@ -24951,10 +24979,15 @@
         "url": "https://www.databricks.com/blog/legacy-lakehouse-how-mazda-accelerated-genai-technical-service-operations",
         "title": "From Legacy to Lakehouse: How Mazda Accelerated GenAI for Technical Service Operations",
         "publishedAt": "2026-03-20"
+      },
+      {
+        "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+        "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+        "publishedAt": "2026-12-09"
       }
     ],
-    "checkedAt": "2026-10-20",
-    "caseCount": 3,
+    "checkedAt": "2026-12-11",
+    "caseCount": 4,
     "yuhoYears": [
       2025
     ]
@@ -29849,7 +29882,7 @@
         "publishedAt": "2026-12-01"
       }
     ],
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-09",
     "caseCount": 13,
     "yuhoYears": []
   },
@@ -30986,7 +31019,7 @@
         "publishedAt": ""
       }
     ],
-    "checkedAt": "2026-10-20",
+    "checkedAt": "2026-12-11",
     "caseCount": 1,
     "yuhoYears": []
   },
@@ -31072,10 +31105,15 @@
         "url": "https://news.mynavi.jp/techplus/article/20261201-5448812/",
         "title": "楽天とみずほFGはAIエージェントをどのように活用しているのか？ Databricksが示す「4つのC」とデータ基盤",
         "publishedAt": "2026-12-01"
+      },
+      {
+        "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003845/",
+        "title": "みずほ証券、PHP脆弱性対応に「Devin」活用、数日かかる調査を38分で 日本でも広がる「AI駆動開発」",
+        "publishedAt": "2026-12-09"
       }
     ],
-    "checkedAt": "2026-12-03",
-    "caseCount": 15,
+    "checkedAt": "2026-12-11",
+    "caseCount": 16,
     "yuhoYears": []
   },
   {
@@ -31765,13 +31803,18 @@
         "publishedAt": "2026-03-31"
       },
       {
+        "url": "https://aws.amazon.com/jp/blogs/news/%E3%80%90%E9%96%8B%E5%82%AC%E5%A0%B1%E5%91%8A%E3%80%91aws-fsi-genai-builders-guild-%EF%BC%8D-%E9%87%91%E8%9E%8D%E3%81%AE%E6%9C%AA%E6%9D%A5%E3%82%92%E3%80%81%E7%94%9F%E6%88%90ai%E3%81%A7%E5%85%B1/",
+        "title": "【開催報告】AWS FSI GenAI Builders Guild － 金融の未来を、生成AIで共に創る －",
+        "publishedAt": "2026-12-10"
+      },
+      {
         "url": "https://www.nomuraholdings.com/doc/jp/investor/library/ar/report/2025_47_58.pdf",
         "title": "Nomura Report 2025（統合報告書）IT／デジタル戦略",
         "publishedAt": ""
       }
     ],
-    "checkedAt": "2026-10-20",
-    "caseCount": 8,
+    "checkedAt": "2026-12-11",
+    "caseCount": 9,
     "yuhoYears": [
       2024,
       2025
@@ -35084,10 +35127,15 @@
         "url": "https://news.mynavi.jp/techplus/article/20261127-5414900/",
         "title": "ドコモは「Devin」に何を任せたのか? 人とAIで進めるアプリ開発の仕組み",
         "publishedAt": "2026-11-27"
+      },
+      {
+        "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003934/",
+        "title": "200人超の「AI上司」導入で、部下の働き方はどう変わった？ 見えてきたメリットと限界 NTTドコモビジネスに狙いを聞いた",
+        "publishedAt": "2026-12-10"
       }
     ],
-    "checkedAt": "2026-11-28",
-    "caseCount": 8,
+    "checkedAt": "2026-12-11",
+    "caseCount": 9,
     "yuhoYears": []
   },
   {
