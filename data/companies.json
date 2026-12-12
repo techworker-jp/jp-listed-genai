@@ -8398,10 +8398,15 @@
         "url": "https://dx.mri.co.jp/column/introduction-labo/",
         "title": "生成AIラボ設立趣旨～生成AIでデジタル変革を加速する～",
         "publishedAt": "2023-09-29"
+      },
+      {
+        "url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZNAP",
+        "title": "有価証券報告書－第57期(2025/10/01－2026/09/30)",
+        "publishedAt": "2026-12-11"
       }
     ],
-    "checkedAt": "2026-10-20",
-    "caseCount": 1,
+    "checkedAt": "2026-12-13",
+    "caseCount": 2,
     "yuhoYears": [
       2023,
       2024,
@@ -15337,6 +15342,11 @@
         "publishedAt": "2025-04-11"
       },
       {
+        "url": "https://www.cyberagent.co.jp/news/detail/id=32619",
+        "title": "生成AIで動画広告の低価格・短納期・高品質を実現する専門組織「日本一のAI動画を追求するセンター」を設立",
+        "publishedAt": "2025-10-20"
+      },
+      {
         "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/latest-examples-of-generative-ai-applications-from-121-companies-released",
         "title": "最新生成 AI 活用事例 121 社を一挙公開！ AI エージェントの本格活用が広がる（2026 年 10 月更新）",
         "publishedAt": "2026-10-27"
@@ -15347,8 +15357,8 @@
         "publishedAt": ""
       }
     ],
-    "checkedAt": "2026-10-30",
-    "caseCount": 4,
+    "checkedAt": "2026-12-13",
+    "caseCount": 5,
     "yuhoYears": [
       2023,
       2024,
@@ -15534,10 +15544,15 @@
         "url": "https://cybozu.co.jp/recruit/workplace/ai-tools.html",
         "title": "社内での生成AI利用状況",
         "publishedAt": "2026-06"
+      },
+      {
+        "url": "https://news.mynavi.jp/techplus/article/20261211-5525226/",
+        "title": "AIが生成したコード、そのまま使って大丈夫？ サイボウズが示す5つのアンチパターン",
+        "publishedAt": "2026-12-11"
       }
     ],
-    "checkedAt": "2026-10-20",
-    "caseCount": 1,
+    "checkedAt": "2026-12-13",
+    "caseCount": 2,
     "yuhoYears": []
   },
   {
@@ -24326,7 +24341,7 @@
         "publishedAt": "2026-08-25"
       }
     ],
-    "checkedAt": "2026-10-20",
+    "checkedAt": "2026-12-13",
     "caseCount": 2,
     "yuhoYears": [
       2025
