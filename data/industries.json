@@ -357,10 +357,10 @@
     "rate": 39.7,
     "ciLow": 33.9,
     "ciHigh": 45.8,
-    "disclosedUse": 74,
-    "rateUse": 28.8,
-    "ciLowUse": 23.6,
-    "ciHighUse": 34.6,
+    "disclosedUse": 75,
+    "rateUse": 29.2,
+    "ciLowUse": 24,
+    "ciHighUse": 35,
     "reference": false
   },
   {
