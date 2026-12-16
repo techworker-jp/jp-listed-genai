@@ -3057,10 +3057,15 @@
         "url": "https://blog.adobe.com/jp/publish/2025/05/29/yaklut-adobe-cc-pro-stock-firefly",
         "title": "株式会社ヤクルト本社｜無制限のストック素材と強力な生成AI機能を有効活用",
         "publishedAt": "2025-05-29"
+      },
+      {
+        "url": "https://prtimes.jp/main/html/rd/p/000000244.000093972.html",
+        "title": "株式会社ヤクルト本社が、AIロープレ「SmartSkill Talk」を導入。営業担当者のお客さま対応力を標準化・高度化",
+        "publishedAt": "2026-12-16"
       }
     ],
-    "checkedAt": "2026-10-20",
-    "caseCount": 1,
+    "checkedAt": "2026-12-17",
+    "caseCount": 2,
     "yuhoYears": []
   },
   {
@@ -8651,6 +8656,24 @@
     "yuhoYears": []
   },
   {
+    "code": "3664",
+    "name": "ＷＩＺＥ",
+    "industry33": "情報・通信業",
+    "market": "グロース",
+    "stage": "使っている・導入した",
+    "firstPublishedAt": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://prtimes.jp/main/html/rd/p/000000272.000037860.html",
+        "title": "WIZE、「グループAI推進チーム」を設置 ー 最新AIで事業成長を加速、サイバーリスク対策も強化",
+        "publishedAt": "2026-12-16"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "caseCount": 1,
+    "yuhoYears": []
+  },
+  {
     "code": "3665",
     "name": "エニグモ",
     "industry33": "情報・通信業",
@@ -9002,10 +9025,15 @@
         "url": "https://www.itmedia.co.jp/enterprise/articles/2509/05/news005.html",
         "title": "生成AIを確実に定着させ、成果を出すための「勝ちパターン」：半年で活用率75％超えを達成したSHIFTに学ぶ",
         "publishedAt": "2025-09-12"
+      },
+      {
+        "url": "https://prtimes.jp/main/html/rd/p/000000201.000018724.html",
+        "title": "法務の知見をAIに実装し、事業部門とともに業務プロセスを変革。SHIFT、契約審査の担い手を広げる新たなNDA審査モデルを確立",
+        "publishedAt": "2026-12-16"
       }
     ],
-    "checkedAt": "2026-11-17",
-    "caseCount": 1,
+    "checkedAt": "2026-12-17",
+    "caseCount": 2,
     "yuhoYears": []
   },
   {
@@ -15009,13 +15037,18 @@
         "publishedAt": "2026-11-19"
       },
       {
+        "url": "https://www.lycorp.co.jp/ja/news/announcements/021068/",
+        "title": "AI倫理基本方針改訂のお知らせ",
+        "publishedAt": "2026-12-16"
+      },
+      {
         "url": "https://www.lycorp.co.jp/ja/news/release/021048/",
         "title": "LINEヤフー、新サービス「Maproom」を本日提供開始",
         "publishedAt": "2026-12-09"
       }
     ],
-    "checkedAt": "2026-12-11",
-    "caseCount": 12,
+    "checkedAt": "2026-12-17",
+    "caseCount": 13,
     "yuhoYears": [
       2025
     ]
