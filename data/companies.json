@@ -8298,10 +8298,15 @@
         "url": "https://fullswing.dena.com/archives/100192/",
         "title": "データホライゾンもAIにオールイン（後編）",
         "publishedAt": "2026-04-06"
+      },
+      {
+        "url": "https://aws.amazon.com/jp/blogs/news/cross-functional-aibpr-jp/",
+        "title": "部門横断の AI BPR :「AI を使っていますか？」と聞くのをやめた日",
+        "publishedAt": "2026-12-17"
       }
     ],
-    "checkedAt": "2026-10-20",
-    "caseCount": 2,
+    "checkedAt": "2026-12-18",
+    "caseCount": 3,
     "yuhoYears": []
   },
   {
@@ -8912,6 +8917,24 @@
     ]
   },
   {
+    "code": "3687",
+    "name": "フィックスターズ",
+    "industry33": "情報・通信業",
+    "market": "プライム",
+    "stage": "使っている・導入した",
+    "firstPublishedAt": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://news.fixstars.com/7769/",
+        "title": "フィックスターズ、「生成AI大賞2026」においてセキュアな社内AI基盤による生産性向上の取組みが優秀賞を受賞",
+        "publishedAt": "2026-12-17"
+      }
+    ],
+    "checkedAt": "2026-12-18",
+    "caseCount": 1,
+    "yuhoYears": []
+  },
+  {
     "code": "3690",
     "name": "イルグルム",
     "industry33": "情報・通信業",
@@ -9251,10 +9274,15 @@
         "url": "https://www2.jpx.co.jp/disc/37690/140120260814521126.pdf",
         "title": "2026年9月期 第3四半期決算説明会資料",
         "publishedAt": "2026-08-14"
+      },
+      {
+        "url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOG3",
+        "title": "有価証券報告書－第33期(2025/10/01－2026/09/30)",
+        "publishedAt": "2026-12-17"
       }
     ],
-    "checkedAt": "2026-10-20",
-    "caseCount": 1,
+    "checkedAt": "2026-12-18",
+    "caseCount": 2,
     "yuhoYears": []
   },
   {
@@ -11573,13 +11601,18 @@
         "publishedAt": "2026-05-28"
       },
       {
+        "url": "https://prtimes.jp/main/html/rd/p/000000441.000024407.html",
+        "title": "国内大手16社との実証で企業の暗黙知をAI資産に変える実装方法を体系化 『日本企業の暗黙知/社内データ AI-Ready化プロジェクト』",
+        "publishedAt": "2026-12-17"
+      },
+      {
         "url": "https://www.microsoft.com/ja-jp/customers/story/18797-mitsubishi-chemical-group-corporation-power-apps",
         "title": "Power Apps を活用しトップダウンとボトムアップの相乗効果で変革する三菱ケミカルグループ",
         "publishedAt": ""
       }
     ],
-    "checkedAt": "2026-10-20",
-    "caseCount": 4,
+    "checkedAt": "2026-12-18",
+    "caseCount": 5,
     "yuhoYears": []
   },
   {
@@ -15045,10 +15078,15 @@
         "url": "https://www.lycorp.co.jp/ja/news/release/021048/",
         "title": "LINEヤフー、新サービス「Maproom」を本日提供開始",
         "publishedAt": "2026-12-09"
+      },
+      {
+        "url": "https://www.lycorp.co.jp/ja/news/release/021075/",
+        "title": "Yahoo!ふるさと納税、生成AIに相談しながら自分に合ったお礼品を探せる機能を提供開始",
+        "publishedAt": "2026-12-17"
       }
     ],
-    "checkedAt": "2026-12-17",
-    "caseCount": 13,
+    "checkedAt": "2026-12-18",
+    "caseCount": 14,
     "yuhoYears": [
       2025
     ]
@@ -21510,10 +21548,15 @@
         "url": "https://www.salesforce.com/jp/news/press-releases/2026/11/18/mitsubishi-electric-customer-news/",
         "title": "三菱電機、グローバルでのデジタル基盤の高度化に向けSalesforceと包括契約を締結、Agentforceを採用",
         "publishedAt": "2026-11-18"
+      },
+      {
+        "url": "https://aws.amazon.com/jp/blogs/news/aws-quick-data-utilization-event-tokyo-osaka-report/",
+        "title": "AWS Quick イベント「AWS Quickで進めるデータ活用の次の一手 〜活用企業・パートナー・AWS社員による事例紹介〜」東京・大阪【開催報告】",
+        "publishedAt": "2026-12-17"
       }
     ],
-    "checkedAt": "2026-12-02",
-    "caseCount": 6,
+    "checkedAt": "2026-12-18",
+    "caseCount": 7,
     "yuhoYears": [
       2025
     ]
@@ -29834,7 +29877,7 @@
         "publishedAt": "2026-02-02"
       }
     ],
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2026-12-18",
     "caseCount": 5,
     "yuhoYears": []
   },
@@ -35285,10 +35328,15 @@
         "url": "https://www.softbank.jp/sbnews/entry/20260616_01",
         "title": "高度化するサイバー攻撃を先端AIで防御。ソフトバンクがOpenAIの技術を活用した「Patching as a Service」を発表",
         "publishedAt": "2026-06-16"
+      },
+      {
+        "url": "https://paypay.ne.jp/notice/20261217/t-chatgpt-paypaycoupon/",
+        "title": "ChatGPTでの会話に合わせて「PayPayクーポン」が提案され、ChatGPT上で獲得できるプラグインの提供を開始します",
+        "publishedAt": "2026-12-17"
       }
     ],
-    "checkedAt": "2026-11-11",
-    "caseCount": 4,
+    "checkedAt": "2026-12-18",
+    "caseCount": 5,
     "yuhoYears": []
   },
   {
@@ -36113,10 +36161,15 @@
         "url": "https://developers.microad.co.jp/entry/2025/12/26/180000",
         "title": "マイクロアドにおける生成AIの活用事例",
         "publishedAt": "2025-12-26"
+      },
+      {
+        "url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOSN",
+        "title": "有価証券報告書－第20期(2025/10/01－2026/09/30)",
+        "publishedAt": "2026-12-17"
       }
     ],
-    "checkedAt": "2026-10-20",
-    "caseCount": 1,
+    "checkedAt": "2026-12-18",
+    "caseCount": 2,
     "yuhoYears": [
       2025
     ]
