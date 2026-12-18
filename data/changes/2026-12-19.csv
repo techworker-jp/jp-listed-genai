@@ -1,0 +1,4 @@
+﻿版,事例ID,区分,変わった列,統合先の事例ID
+2026-12-19,4751-0006,追加,,
+2026-12-19,9433-0009,追加,,
+2026-12-19,9438-0001,変更,approach;checked_at;source_count;sources_detail;timing_note,

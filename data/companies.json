@@ -15418,6 +15418,11 @@
         "publishedAt": "2025-04-11"
       },
       {
+        "url": "https://www.cyberagent.co.jp/news/detail/id=32077",
+        "title": "開発AIエージェント導入に年間約4億円を投資決定",
+        "publishedAt": "2025-06-19"
+      },
+      {
         "url": "https://www.cyberagent.co.jp/news/detail/id=32619",
         "title": "生成AIで動画広告の低価格・短納期・高品質を実現する専門組織「日本一のAI動画を追求するセンター」を設立",
         "publishedAt": "2025-10-20"
@@ -15433,8 +15438,8 @@
         "publishedAt": ""
       }
     ],
-    "checkedAt": "2026-12-13",
-    "caseCount": 5,
+    "checkedAt": "2026-12-19",
+    "caseCount": 6,
     "yuhoYears": [
       2023,
       2024,
@@ -35288,13 +35293,18 @@
         "publishedAt": "2026-11-05"
       },
       {
+        "url": "https://aws.amazon.com/jp/blogs/news/202611-au-denki-ai-chat-agent/",
+        "title": "安全は人ではなく仕組みで担保する：auエネルギー＆ライフの AI 駆動開発と auでんき AI チャット",
+        "publishedAt": "2026-12-18"
+      },
+      {
         "url": "https://aws.amazon.com/jp/blogs/news/kddi-ponta-pass-ai-dlc/",
         "title": "KDDI が Ponta パスの商用開発で AI-DLC を実践、API 17 本を 5 営業日で開発",
         "publishedAt": "2026-12-03"
       }
     ],
-    "checkedAt": "2026-12-05",
-    "caseCount": 8,
+    "checkedAt": "2026-12-19",
+    "caseCount": 9,
     "yuhoYears": [
       2023,
       2024,
@@ -35402,7 +35412,7 @@
         "publishedAt": "2026-02-27"
       }
     ],
-    "checkedAt": "2026-10-20",
+    "checkedAt": "2026-12-19",
     "caseCount": 2,
     "yuhoYears": []
   },

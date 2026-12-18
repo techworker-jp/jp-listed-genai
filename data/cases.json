@@ -53417,6 +53417,75 @@
     "lastChangedVersion": "2026-12-13"
   },
   {
+    "id": "4751-0006",
+    "code": "4751",
+    "name": "サイバーエージェント",
+    "industry33": "サービス業",
+    "market": "プライム",
+    "kind": "活用事例",
+    "title": "開発AIエージェントに年約4億円を投じてエンジニア約1,200名の利用費を補い、「AIドリブン推進室」で開発組織を変える",
+    "summary": "エンジニア約1,200名が業務に合わせてコーディングやコードレビュー、ドキュメント作成の生成AIツールを選んで使えるよう、1人月200ドルまで会社が負担する。2025年8月には、AIエージェントと組んで開発する体制づくりを担う専任の「AIドリブン推進室」を置いた。",
+    "problem": "事業をさらに伸ばすには、エンジニア一人ひとりのAIスキルを上げる必要があると判断した。",
+    "approach": "2023年4月からGitHub Copilotを全社に入れ、Cursor・Cline・Windsurf・Devinなどを部門ごとに導入してきた。推進室はリスキリング、生産性の計測と評価、キャリアラダーの見直し、AI関連のイベントを担う。有価証券報告書では、各事業のAIの活用度を測って順位を付ける施策も挙げている。",
+    "outcome": "部門ごとのツール導入により、約1年半でエンジニアの開発の工数の約4割をAIが補うようになったとしている。",
+    "limitations": "工数の約4割は費用の補助を始める前のツール導入の結果。補助や推進室の効果の数字は、これらの出典には書かれていない。",
+    "areaMain": "ソフトウェア開発・IT",
+    "areas": [
+      "ソフトウェア開発・IT",
+      "人事・採用・育成"
+    ],
+    "useMain": "コード生成",
+    "uses": [
+      "コード生成",
+      "業務の自動化・AIエージェント",
+      "文章の作成・下書き"
+    ],
+    "audience": "社内の業務",
+    "scope": "不明",
+    "stage": "本番運用",
+    "policyTypes": [],
+    "providers": [
+      "Microsoft",
+      "海外のその他の企業",
+      "オープンソース"
+    ],
+    "products": [
+      "GitHub Copilot",
+      "Cursor",
+      "Cline",
+      "Windsurf",
+      "Devin"
+    ],
+    "publishedAt": "2025-06-19",
+    "startedAt": "2023-04",
+    "sources": [
+      {
+        "url": "https://www.cyberagent.co.jp/news/detail/id=32077",
+        "title": "開発AIエージェント導入に年間約4億円を投資決定",
+        "publisher": "サイバーエージェント",
+        "publishedAt": "2025-06-19",
+        "kind": "当事者の発表"
+      },
+      {
+        "url": "https://www.cyberagent.co.jp/news/detail/id=32271",
+        "title": "エンジニアとAIエージェントが協働する革新的な開発組織への進化に向け、「AIドリブン推進室」を新設",
+        "publisher": "サイバーエージェント",
+        "publishedAt": "2025-08-01",
+        "kind": "当事者の発表"
+      },
+      {
+        "url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZP41",
+        "title": "有価証券報告書－第29期(2025/10/01－2026/09/30)",
+        "publisher": "サイバーエージェント",
+        "publishedAt": "2026-12-18",
+        "kind": "IR・経営資料"
+      }
+    ],
+    "checkedAt": "2026-12-19",
+    "firstVersion": "2026-12-19",
+    "lastChangedVersion": "2026-12-19"
+  },
+  {
     "id": "4752-0001",
     "code": "4752",
     "name": "昭和システムエンジニアリング",
@@ -130337,6 +130406,67 @@
     "lastChangedVersion": "2026-12-05"
   },
   {
+    "id": "9433-0009",
+    "code": "9433",
+    "name": "ＫＤＤＩ",
+    "industry33": "情報・通信業",
+    "market": "プライム",
+    "kind": "活用事例",
+    "title": "auエネルギー＆ライフが Claude Code を使うAI駆動開発で、auでんきの公式サイトに置く顧客向けのAIチャットを内製",
+    "summary": "電力小売のauエネルギー＆ライフは、要件の整理、実装、試験をAIに任せ、設計の判断と本番への反映の承認を人がする進め方で、ログインなしで使える顧客向けのAIチャットを数人の兼任チームで作った。回答には Amazon Bedrock の Claude Haiku を使い、料金は専用のツールで返す。",
+    "problem": "社員約140名で多くの業務を担い、外注するほどではない小さな開発の依頼が多く残っていた。作る中で得た知見を社内に残す手段も求めていた。",
+    "approach": "要件を対話でまとめる「受付 AI」を Amazon Bedrock 上に作り、実装は Claude Code に社内のセキュリティ基準と開発ルールを Skill として読ませて進めた。AIは専用の権限で動かし、想定外の差分が出たら止まるよう指示した。KDDIグループの開発会社が支援した。",
+    "outcome": "公開から50日で約2,700問を受け、約4割はお客さまセンターの受付時間外だった。回答までの時間は中央値で約6秒、AWSの利用料は月数十ドル。公開前の100問の検査では98問が妥当な回答か適切な断りだった。",
+    "limitations": "出典は AWS のブログへの当事者の寄稿。AI駆動開発で作った最初の本格的な案件で、ほかの依頼や全社への展開はこれからとしている。",
+    "areaMain": "顧客対応・問い合わせ",
+    "areas": [
+      "顧客対応・問い合わせ",
+      "ソフトウェア開発・IT"
+    ],
+    "useMain": "対話での応対",
+    "uses": [
+      "対話での応対",
+      "検索・質問への回答",
+      "コード生成"
+    ],
+    "audience": "両方",
+    "scope": "不明",
+    "stage": "本番運用",
+    "policyTypes": [],
+    "providers": [
+      "Anthropic",
+      "AWS"
+    ],
+    "products": [
+      "Claude Code",
+      "Amazon Bedrock",
+      "Claude Haiku",
+      "Claude Haiku 4.5",
+      "Claude Haiku 5.5",
+      "Strands Agents",
+      "Amazon Bedrock Guardrails",
+      "Amazon Bedrock Knowledge Bases",
+      "auでんき",
+      "auでんき AI チャット",
+      "受付 AI",
+      "Skill"
+    ],
+    "publishedAt": "2026-12-18",
+    "startedAt": "",
+    "sources": [
+      {
+        "url": "https://aws.amazon.com/jp/blogs/news/202611-au-denki-ai-chat-agent/",
+        "title": "安全は人ではなく仕組みで担保する：auエネルギー＆ライフの AI 駆動開発と auでんき AI チャット",
+        "publisher": "AWS ブログ（日本）",
+        "publishedAt": "2026-12-18",
+        "kind": "提供企業の導入事例"
+      }
+    ],
+    "checkedAt": "2026-12-19",
+    "firstVersion": "2026-12-19",
+    "lastChangedVersion": "2026-12-19"
+  },
+  {
     "id": "9434-0001",
     "code": "9434",
     "name": "ソフトバンク",
@@ -130622,7 +130752,7 @@
     "title": "AIエンジニアリング部を新設し、Devin・Claude Code・Cursorを入れ、外部の研修でAI駆動の開発に切り替える",
     "summary": "エムティーアイはGitHub Copilotを早くから入れていたが、使うのは一部のエンジニアに限られていた。テクノロジー本部に新設したAIエンジニアリング部が中心になり、Devin・Claude Code・Cursorの導入を進め、クラスメソッドの「AI駆動開発実践プログラム」（座学と実践のワークショップ）を採用した。",
     "problem": "GitHub Copilotを入れても、使う人が一部のエンジニアにとどまっていた。",
-    "approach": "部長が2025年に海外と国内のカンファレンスで危機感を持ったことがきっかけ。全社での活用を課題に掲げている。",
+    "approach": "部長が2025年に海外と国内のカンファレンスで危機感を持ったことがきっかけ。全社での活用を課題に掲げている。2026年12月の有価証券報告書では、企画から運用までの開発の各工程に生成AIを入れるAI駆動開発をグループで進め、品質を上げて期間を縮めるとした。",
     "outcome": "事業部門でもAIのコーディングエージェントの利用が広がり、エンジニアでなくても画面の試作品を作れる担当者が増え、事業部とエンジニアの意思疎通と意思決定が速くなったとしている。",
     "limitations": "出典は研修を提供したクラスメソッドの導入事例で、効果の数値は書かれていない。",
     "areaMain": "ソフトウェア開発・IT",
@@ -130657,11 +130787,18 @@
         "publisher": "クラスメソッド",
         "publishedAt": "2026-02-27",
         "kind": "提供企業の導入事例"
+      },
+      {
+        "url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZOTR",
+        "title": "有価証券報告書－第31期(2025/10/01－2026/09/30)",
+        "publisher": "エムティーアイ",
+        "publishedAt": "2026-12-18",
+        "kind": "IR・経営資料"
       }
     ],
-    "checkedAt": "2026-10-20",
+    "checkedAt": "2026-12-19",
     "firstVersion": "2026-10-21",
-    "lastChangedVersion": "2026-10-21"
+    "lastChangedVersion": "2026-12-19"
   },
   {
     "id": "9438-0002",
