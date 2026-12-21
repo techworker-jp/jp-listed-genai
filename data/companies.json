@@ -12111,17 +12111,17 @@
     "name": "ハイブリッドテクノロジーズ",
     "industry33": "情報・通信業",
     "market": "グロース",
-    "stage": "検討・計画",
-    "firstPublishedAt": "2025-12-19",
+    "stage": "試している",
+    "firstPublishedAt": "2026-12-21",
     "sources": [
       {
-        "url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100XBWA",
-        "title": "有価証券報告書－第10期(2024/10/01－2025/09/30)",
-        "publishedAt": "2025-12-19"
+        "url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZPID",
+        "title": "有価証券報告書－第11期(2025/10/01－2026/09/30)",
+        "publishedAt": "2026-12-21"
       }
     ],
-    "checkedAt": "2026-10-20",
-    "caseCount": 0,
+    "checkedAt": "2026-12-22",
+    "caseCount": 1,
     "yuhoYears": [
       2025
     ]
@@ -15083,10 +15083,15 @@
         "url": "https://www.lycorp.co.jp/ja/news/release/021075/",
         "title": "Yahoo!ふるさと納税、生成AIに相談しながら自分に合ったお礼品を探せる機能を提供開始",
         "publishedAt": "2026-12-17"
+      },
+      {
+        "url": "https://www.lycorp.co.jp/ja/news/release/021082/",
+        "title": "Agent i、気になるテーマの最新情報をAIが整理して届ける 「情報収集」エージェントを提供開始",
+        "publishedAt": "2026-12-21"
       }
     ],
-    "checkedAt": "2026-12-18",
-    "caseCount": 14,
+    "checkedAt": "2026-12-22",
+    "caseCount": 15,
     "yuhoYears": [
       2025
     ]
@@ -20813,10 +20818,15 @@
         "url": "https://www.daikin.co.jp/-/media/Project/Daikin/daikin_co_jp/investor/library/annual/2026/2026-pdf.pdf",
         "title": "統合報告書2026",
         "publishedAt": "2026-08-28"
+      },
+      {
+        "url": "https://prtimes.com/main/html/rd/p/000000525.000057729.html",
+        "title": "ダイキン工業、オラクルのAI技術を活用し、グローバルな問い合わせ情報を事業に活かせる知見に転換",
+        "publishedAt": "2026-12-21"
       }
     ],
-    "checkedAt": "2026-10-20",
-    "caseCount": 6,
+    "checkedAt": "2026-12-22",
+    "caseCount": 7,
     "yuhoYears": [
       2025
     ]

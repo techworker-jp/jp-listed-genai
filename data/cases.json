@@ -42350,6 +42350,50 @@
     "lastChangedVersion": "2026-10-21"
   },
   {
+    "id": "4260-0001",
+    "code": "4260",
+    "name": "ハイブリッドテクノロジーズ",
+    "industry33": "情報・通信業",
+    "market": "グロース",
+    "kind": "活用事例",
+    "title": "開発の仕事と管理業務で、生成AIを入れてよいかを検証し、事業の効率化を進める",
+    "summary": "2026年9月期の有価証券報告書で、開発事業と管理業務に生成AIの技術を入れることを検証し、事業の効率を上げる取り組みを進めたと説明した。課題の項でも、開発の作業で生成AIを積極的に使い、開発の効率と品質を高めていく方針を示している。",
+    "problem": "IT人材の需要が高まり、求められる開発の体制も高度になっていることを、日本とベトナムで続く課題に挙げている。",
+    "approach": "",
+    "outcome": "",
+    "limitations": "有価証券報告書の短い記載で、使った製品・具体的な用途・対象の部署・効果は書かれていない。「導入検証」とあり、業務で本格的に使っているかは分からない。",
+    "areaMain": "ソフトウェア開発・IT",
+    "areas": [
+      "ソフトウェア開発・IT"
+    ],
+    "useMain": "特定しない（用途の記載なし）",
+    "uses": [
+      "特定しない（用途の記載なし）"
+    ],
+    "audience": "社内の業務",
+    "scope": "不明",
+    "stage": "実証・試行",
+    "policyTypes": [],
+    "providers": [
+      "非公表"
+    ],
+    "products": [],
+    "publishedAt": "2026-12-21",
+    "startedAt": "",
+    "sources": [
+      {
+        "url": "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZPID",
+        "title": "有価証券報告書－第11期(2025/10/01－2026/09/30)",
+        "publisher": "ハイブリッドテクノロジーズ",
+        "publishedAt": "2026-12-21",
+        "kind": "IR・経営資料"
+      }
+    ],
+    "checkedAt": "2026-12-22",
+    "firstVersion": "2026-12-22",
+    "lastChangedVersion": "2026-12-22"
+  },
+  {
     "id": "4261-0001",
     "code": "4261",
     "name": "アジアクエスト",
@@ -52409,6 +52453,58 @@
     "checkedAt": "2026-12-18",
     "firstVersion": "2026-12-18",
     "lastChangedVersion": "2026-12-18"
+  },
+  {
+    "id": "4689-0015",
+    "code": "4689",
+    "name": "ＬＩＮＥヤフー",
+    "industry33": "情報・通信業",
+    "market": "プライム",
+    "kind": "活用事例",
+    "title": "「Agent i」で、選んだテーマの新しい動きを生成AIが1本にまとめる「情報収集」エージェント",
+    "summary": "AIエージェント「Agent i」で、利用者が関心を持つ300超のテーマについて、提携先の記事やWebの情報を生成AIが要約・整理し、背景や今後の見どころも含めた1本の読み物にして届ける機能を始めた。図解や画像も使い、参照元を示し、新しい情報に応じて毎日更新する。",
+    "problem": "人物・スポーツ・商品などの新しい動きを知るには、いくつもの記事を読み比べて関係を自分で整理する必要があり、話題を追い続けるのも難しく、大事な動きを見落としがちだった。",
+    "approach": "「Agent i」でテーマをタスクとして登録すると、まとめができたときに「Agent i」や「Yahoo! JAPAN」アプリで知らせる。「Yahoo!ニュース」の記事でテーマをフォローすると自動で登録される。中のモデルは Gemini Enterprise Agent Platform（旧 Vertex AI）か OpenAI のAPI。",
+    "outcome": "",
+    "limitations": "生成AIの出力の信頼性や正確さは保証しないと書いている。対象のテーマは順に広げる予定。13歳未満には利用を控えるよう求めている。",
+    "areaMain": "広報・コンテンツ制作",
+    "areas": [
+      "広報・コンテンツ制作"
+    ],
+    "useMain": "要約・議事録",
+    "uses": [
+      "要約・議事録",
+      "業務の自動化・AIエージェント"
+    ],
+    "audience": "顧客向けの製品・サービス",
+    "scope": "不明",
+    "stage": "導入を発表",
+    "policyTypes": [],
+    "providers": [
+      "Google",
+      "OpenAI"
+    ],
+    "products": [
+      "Agent i",
+      "Gemini Enterprise Agent Platform",
+      "Vertex AI",
+      "Yahoo! JAPAN",
+      "Yahoo!ニュース"
+    ],
+    "publishedAt": "2026-12-21",
+    "startedAt": "2026-12",
+    "sources": [
+      {
+        "url": "https://www.lycorp.co.jp/ja/news/release/021082/",
+        "title": "Agent i、気になるテーマの最新情報をAIが整理して届ける 「情報収集」エージェントを提供開始",
+        "publisher": "LINEヤフー",
+        "publishedAt": "2026-12-21",
+        "kind": "当事者の発表"
+      }
+    ],
+    "checkedAt": "2026-12-22",
+    "firstVersion": "2026-12-22",
+    "lastChangedVersion": "2026-12-22"
   },
   {
     "id": "4694-0001",
@@ -70922,6 +71018,64 @@
     "checkedAt": "2026-10-20",
     "firstVersion": "2026-10-21",
     "lastChangedVersion": "2026-10-21"
+  },
+  {
+    "id": "6367-0007",
+    "code": "6367",
+    "name": "ダイキン工業",
+    "industry33": "機械",
+    "market": "プライム",
+    "kind": "活用事例",
+    "title": "化学事業部で、海外の顧客から届く問い合わせを「OCI Enterprise AI」で訳して要約し、相手企業も調べる",
+    "summary": "化学事業部が、各国のWebサイト経由で寄せられる問い合わせを、「Oracle Integration」で既存のシステムから取り出し、「OCI Enterprise AI」で翻訳・要約し、問い合わせてきた企業の調べものまでを行う仕組みを入れ、本番で動かしている。結果は問い合わせの記録に足され、CRMに渡る。",
+    "problem": "年に約4,000件の問い合わせが届き、担当部門へ渡す前の翻訳・要約や相手企業の調査を事務局の担当者が手で行っていて時間がかかった。担当者によって整理の仕方が違うことも課題だった。",
+    "approach": "問い合わせを管理する今のMAのシステムとCRMは替えずに、間にAIの処理とシステムの連携を組み込んだ。営業担当者は顧客に対応する前に、AIが作った情報を確かめる。設計・構築は日本オラクルが支援した。",
+    "outcome": "問い合わせに関わる作業の工数が月に約75時間減った。問い合わせの中身を日英の両方で読めるようになり、地域ごとの担当者の間で共有しやすくなった。空いた時間を問い合わせの分析や市場のニーズの把握に回している。",
+    "limitations": "主な出典は提供会社（日本オラクル）の発表。日本オラクルの発表には「生成AI」の語が無く、生成AIサービスと書くのは報道（IT Leaders）。ダイキン工業自身の発表は見つからなかった。",
+    "areaMain": "顧客対応・問い合わせ",
+    "areas": [
+      "顧客対応・問い合わせ",
+      "営業・マーケティング"
+    ],
+    "useMain": "翻訳",
+    "uses": [
+      "翻訳",
+      "要約・議事録",
+      "業務の自動化・AIエージェント"
+    ],
+    "audience": "社内の業務",
+    "scope": "1部署・1業務",
+    "stage": "本番運用",
+    "policyTypes": [],
+    "providers": [
+      "海外のその他の企業"
+    ],
+    "products": [
+      "OCI Enterprise AI",
+      "Oracle Integration",
+      "Oracle Cloud Infrastructure（OCI）Enterprise AI"
+    ],
+    "publishedAt": "2026-12-21",
+    "startedAt": "",
+    "sources": [
+      {
+        "url": "https://prtimes.com/main/html/rd/p/000000525.000057729.html",
+        "title": "ダイキン工業、オラクルのAI技術を活用し、グローバルな問い合わせ情報を事業に活かせる知見に転換",
+        "publisher": "日本オラクル（PR TIMES）",
+        "publishedAt": "2026-12-21",
+        "kind": "提供企業の導入事例"
+      },
+      {
+        "url": "https://it.impress.co.jp/articles/-/30145",
+        "title": "ダイキン工業の化学事業部、海外からの問い合わせの翻訳・要約と企業調査をAIで自動化",
+        "publisher": "IT Leaders",
+        "publishedAt": "2026-12-21",
+        "kind": "報道"
+      }
+    ],
+    "checkedAt": "2026-12-22",
+    "firstVersion": "2026-12-22",
+    "lastChangedVersion": "2026-12-22"
   },
   {
     "id": "6368-0001",
